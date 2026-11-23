@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Deception III - Dark Delusion"
+id = "SLUS-01067"
+players = 1
+exe = "disc/SLUS_010.67"
+disc = "disc/Deception III - Dark Delusion (USA).cue"
+discs = ["disc/Deception III - Dark Delusion (USA).cue"]
+disc_serials = ["SLUS-01067"]
+load_address = "0x80010000"
+entry_pc = "0x80070B64"
+text_size = "0x000C7000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Deception III - Dark Delusion (USA).bin"
+cue_name = "Deception III - Dark Delusion (USA).cue"
+boot_exe = "SLUS_010.67"
+known_sizes = [688451568]
+known_md5 = [
+  "d8826717bb831b2fa3580f72cb47cd3d",
+]
+known_sha1 = [
+  "12c77d5dc93a5f9f6d3fdba39692575f27c81012",
+]
+known_crc32 = [
+  "49e79f4d",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Deception III - Dark Delusion Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "020e442a320c5133c0dbca1a0852bda07134203b5d52f363b7d26010603dce8e"

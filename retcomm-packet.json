@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "deception-iii-dark-delusion-psx",
+  "name": "Deception III - Dark Delusion",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "deception-iii-dark-delusion-recomp",
+  "rom_identity": {
+    "crc32": [
+      "49e79f4d"
+    ],
+    "md5": [
+      "d8826717bb831b2fa3580f72cb47cd3d"
+    ],
+    "sha1": [
+      "12c77d5dc93a5f9f6d3fdba39692575f27c81012"
+    ],
+    "disc_serials": [
+      "SLUS-01067"
+    ],
+    "sizes": [
+      688451568
+    ],
+    "filenames": [
+      "Deception III - Dark Delusion (USA).cue",
+      "Deception III - Dark Delusion (USA).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "020e442a320c5133c0dbca1a0852bda07134203b5d52f363b7d26010603dce8e"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/deception-iii-dark-delusion-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "deception-iii-dark-delusion-*-windows-x64.zip",
+      "linux-x64": "deception-iii-dark-delusion-*-linux-x64.zip",
+      "macos-arm64": "deception-iii-dark-delusion-*-macos-arm64.zip",
+      "macos-x64": "deception-iii-dark-delusion-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "deception_iii_dark_delusion.exe",
+    "linux": "deception_iii_dark_delusion",
+    "macos": "deception_iii_dark_delusion"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/deception-iii-dark-delusion-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

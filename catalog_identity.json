@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Deception III - Dark Delusion",
+    "id": "SLUS-01067",
+    "boot_exe": "SLUS_010.67"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Deception III - Dark Delusion (USA).cue",
+    "bin_name": "Deception III - Dark Delusion (USA).bin",
+    "track_counts": [
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 688451568,
+      "md5": "d8826717bb831b2fa3580f72cb47cd3d",
+      "sha1": "12c77d5dc93a5f9f6d3fdba39692575f27c81012",
+      "crc32": "49e79f4d"
+    },
+    "disc_fp": "020e442a320c5133c0dbca1a0852bda07134203b5d52f363b7d26010603dce8e"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80070B64",
+    "text_size": "0x000C7000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 1130,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
